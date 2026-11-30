@@ -14,4 +14,4 @@ Delays simulate network and server time. The project demonstrates `async`/`await
 JavaScript · HTML · CSS (no frameworks)
 
 ## Running
-Open `html/main.html` in a browser on Windows. Some file references differ in letter case from the files, so a case-sensitive host will not find them.
+Open `html/main.html` in a browser.

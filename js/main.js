@@ -6,8 +6,8 @@ const colors = {
 };
 
 const pictures = {
-    Tiferet: '../img/tiferet.png',
-    Sara: '../img/sara.png',
+    Tiferet: '../img/TIFERET.png',
+    Sara: '../img/SARA.png',
     Miriam: '../img/MIRIAM.png'
 }
 const clients = [
